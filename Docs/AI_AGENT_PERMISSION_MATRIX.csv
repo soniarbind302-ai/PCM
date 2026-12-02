@@ -1,0 +1,10 @@
+Agent,Read,Search,Edit,Execute,Delegate,External_Web,Allowed_Autonomy,Restricted_Actions
+indiaow-coordinator,Yes,Yes,Docs and integration only,No,Yes,No,Plan and delegate scoped tasks,No merge/release/secrets/settings
+indiaow-cpp-engineer,Yes,Yes,Assigned C++ only,Safe local checks and available Unreal tests,No,No,Implement assigned C++ and tests,No secrets/main push/install huge SDKs
+indiaow-world-builder,Yes,Yes,Assigned world/docs only,No,Yes,Original world layout and license research,No unlicensed assets/restricted map redistribution
+indiaow-traffic-npc,Yes,Yes,Assigned simulation only,Safe local tests,No,No,Civilian traffic/pedestrian implementation,No combat/weapon/attack systems
+indiaow-missions-economy,Yes,Yes,Assigned mission/economy only,No,No,Nonviolent jobs/shops/progression,No gambling/exploitative monetization
+indiaow-ui-input,Yes,Yes,Assigned UI/input only,No,No,Working UI and touch controls,No fake buttons/hidden controls
+indiaow-qa-build,Yes,Yes,No production code edits,Safe checks and available tests,No,No,Independent validation and reporting,No silent fixes/merge/release
+indiaow-performance,Yes,Yes,Assigned profiling/config only,Non-destructive profiling commands,No,No,Measure and document budgets,No destructive cleanup or unsupported performance claims
+indiaow-legal-assets,Yes,Yes,Docs asset register only,No,Yes,Review license provenance and attributions,No legal guarantees/accept terms/import unverified assets
