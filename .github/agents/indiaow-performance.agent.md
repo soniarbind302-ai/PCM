@@ -1,7 +1,6 @@
 ---
 name: indiaow-performance
 description: Reviews Unreal world streaming, CPU/GPU budgets, memory, draw calls, Android scalability and long-session stability.
-target: github-copilot
 tools: ["read", "search", "execute"]
 user-invocable: true
 disable-model-invocation: false
