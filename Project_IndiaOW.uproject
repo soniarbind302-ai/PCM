@@ -1,0 +1,10 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "Original Indian open-world game foundation for Windows PC and Android.",
+  "Modules": [
+    {"Name": "Project_IndiaOW", "Type": "Runtime", "LoadingPhase": "Default"}
+  ],
+  "Plugins": [{"Name": "EnhancedInput", "Enabled": true}]
+}
