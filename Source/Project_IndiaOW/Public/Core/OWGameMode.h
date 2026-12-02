@@ -11,4 +11,7 @@ class PROJECT_INDIAOW_API AOWGameMode : public AGameModeBase
 
 public:
     AOWGameMode();
+
+    virtual void BeginPlay() override;
+    virtual AActor* ChoosePlayerStart_Implementation(AController* Player) override;
 };
