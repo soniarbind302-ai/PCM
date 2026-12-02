@@ -1,7 +1,6 @@
 ---
 name: indiaow-world-builder
 description: Designs original Indian city regions, road/building layout data, World Partition organization and environment asset integration.
-target: github-copilot
 tools: ["read", "search", "edit", "web"]
 user-invocable: true
 disable-model-invocation: false
