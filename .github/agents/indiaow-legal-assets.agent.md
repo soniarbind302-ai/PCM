@@ -1,7 +1,6 @@
 ---
 name: indiaow-legal-assets
 description: Audits third-party code, plugins, models, audio, fonts, map data, attributions and redistribution constraints.
-target: github-copilot
 tools: ["read", "search", "web"]
 user-invocable: true
 disable-model-invocation: false
