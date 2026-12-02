@@ -1,7 +1,6 @@
 ---
 name: indiaow-coordinator
 description: Coordinates the IndiaOW specialist agents, breaks approved milestones into non-overlapping tasks, integrates reports, and prepares a reviewable pull request.
-target: github-copilot
 tools: ["read", "search", "edit", "agent"]
 user-invocable: true
 disable-model-invocation: false
