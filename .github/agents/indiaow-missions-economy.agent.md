@@ -1,7 +1,6 @@
 ---
 name: indiaow-missions-economy
 description: Builds functional nonviolent jobs, shops, inventory, player progression, economy transactions and local save data.
-target: github-copilot
 tools: ["read", "search", "edit"]
 user-invocable: true
 disable-model-invocation: false
