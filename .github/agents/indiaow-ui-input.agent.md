@@ -1,7 +1,6 @@
 ---
 name: indiaow-ui-input
 description: Implements responsive game UI, accessibility, keyboard/controller-ready input abstractions and Android touch controls.
-target: github-copilot
 tools: ["read", "search", "edit"]
 user-invocable: true
 disable-model-invocation: false
