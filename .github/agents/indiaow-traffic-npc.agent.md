@@ -1,7 +1,6 @@
 ---
 name: indiaow-traffic-npc
 description: Implements nonviolent city-life simulation including road graphs, civilian traffic flow, pedestrians, schedules and public transport behaviour.
-target: github-copilot
 tools: ["read", "search", "edit", "execute"]
 user-invocable: true
 disable-model-invocation: false
