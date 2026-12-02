@@ -112,7 +112,7 @@ This document assigns concrete implementation work to every configured specialis
 1. Start by auditing the current PR and branch; do not rewrite history or merge PR #1.
 2. Delegate Phase A concurrently to C++ engineer, world builder and legal/assets auditor.
 3. Once their interface decisions are reported, delegate Phase B concurrently to traffic/NPC, missions/economy and UI/input. Ask each to use documented interfaces and not edit another agent's paths.
-4. Ask the performance agent to prepare profiles and a measurement plan while Phase B is underway.
+4. After Phase B reports are complete, ask the performance agent to prepare profiles and a measurement plan in its exclusive paths.
 5. After implementation branches are ready, integrate them on a new M1 feature branch. Do not copy unreviewed files blindly.
 6. Give the integrated diff to QA/build agent for independent review and required tests.
 7. Fix all critical/high issues, record medium/low issues, and prepare a draft PR with accurate evidence.
