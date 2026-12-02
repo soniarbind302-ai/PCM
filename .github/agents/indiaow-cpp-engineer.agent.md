@@ -1,7 +1,6 @@
 ---
 name: indiaow-cpp-engineer
 description: Implements and maintains Unreal Engine C++ runtime foundations, gameplay components, data validation and automation tests.
-target: github-copilot
 tools: ["read", "search", "edit", "execute"]
 user-invocable: true
 disable-model-invocation: false
