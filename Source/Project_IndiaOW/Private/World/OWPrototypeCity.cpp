@@ -62,17 +62,18 @@ void AOWPrototypeCity::BeginPlay()
         FVector(2.0f, 200.0f, 0.12f), true);
 
     // Simple low-cost buildings around the road grid; these are greybox placeholders.
+    // Locations and dimensions are in Unreal centimetres.
     const FVector BuildingLocations[] = {
-        FVector(35, 25, 9), FVector(58, 30, 14), FVector(82, 25, 11),
-        FVector(-35, 25, 12), FVector(-60, 35, 8), FVector(-85, 25, 16),
-        FVector(35, -28, 13), FVector(62, -35, 9), FVector(85, -28, 15),
-        FVector(-35, -30, 10), FVector(-62, -40, 17), FVector(-85, -25, 11)
+        FVector(3500, 2500, 900), FVector(5800, 3000, 1400), FVector(8200, 2500, 1100),
+        FVector(-3500, 2500, 1200), FVector(-6000, 3500, 800), FVector(-8500, 2500, 1600),
+        FVector(3500, -2800, 1300), FVector(6200, -3500, 900), FVector(8500, -2800, 1500),
+        FVector(-3500, -3000, 1000), FVector(-6200, -4000, 1700), FVector(-8500, -2500, 1100)
     };
 
     for (int32 Index = 0; Index < UE_ARRAY_COUNT(BuildingLocations); ++Index)
     {
         const FVector Scale(7.0f + (Index % 3) * 1.5f, 6.0f + (Index % 2) * 2.0f,
-            BuildingLocations[Index].Z / 2.0f);
+            BuildingLocations[Index].Z / 50.0f);
         AddBox(*FString::Printf(TEXT("GreyboxBuilding_%02d"), Index + 1),
             BuildingLocations[Index], Scale, true);
     }
