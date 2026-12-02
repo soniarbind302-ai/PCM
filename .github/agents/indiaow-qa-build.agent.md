@@ -1,7 +1,6 @@
 ---
 name: indiaow-qa-build
 description: Reviews code changes, writes test plans and runs available source checks, Unreal automation and platform build diagnostics.
-target: github-copilot
 tools: ["read", "search", "execute"]
 user-invocable: true
 disable-model-invocation: false
